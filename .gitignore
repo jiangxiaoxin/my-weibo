@@ -1,0 +1,34 @@
+# 依赖与构建缓存
+node_modules/
+.vite/
+.cache/
+.eslintcache
+
+# 编译输出、安装包和测试产物
+/dist/
+/release/
+/test-results/
+/playwright-report/
+/coverage/
+*.log
+
+# 本地配置和签名私钥
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+.npmrc
+*.pfx
+*.p12
+*.key
+*.pem
+
+# 编辑器和操作系统生成的文件
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store

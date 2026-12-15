@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none';script-src 'self';style-src 'unsafe-inline'"
+  /><title>微博 98</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      box-sizing: border-box;
+      border: 3px outset silver;
+      background: silver;
+      font: 14px SimSun;
+      padding: 2px;
+    }
+    header {
+      background: linear-gradient(90deg, navy, #1084d0);
+      color: white;
+      font-weight: bold;
+      line-height: 28px;
+      padding: 2px 5px;
+      -webkit-app-region: drag;
+    }
+    button {
+      background: silver;
+      border: 2px outset silver;
+      color: black;
+      font: 13px SimSun;
+      padding: 4px 8px;
+      -webkit-app-region: no-drag;
+    }
+    button:active {
+      border-style: inset;
+    }
+    header button {
+      float: right;
+      font-weight: bold;
+    }
+    footer {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      position: absolute;
+      bottom: 10px;
+      left: 9px;
+      right: 9px;
+    }
+    span {
+      flex: 1;
+      border: 2px inset silver;
+      padding: 5px;
+    }
+    @media (prefers-color-scheme: dark) {
+      body,
+      button {
+        background: #41444c;
+        color: white;
+        border-color: #777;
+      }
+    }
+  </style>
+  <header>微博 98　扫码登录<button id="close" aria-label="关闭">×</button></header>
+  <footer>
+    <span>微博官方认证</span><button id="retry">刷新</button><button id="expand">完整页面</button>
+  </footer>
+  <script src="signin.js"></script>
+</html>
